@@ -9,6 +9,7 @@
 [![Docker](https://github.com/Wolfi-OwO/cli-image-upscaler/actions/workflows/docker.yml/badge.svg)](https://github.com/Wolfi-OwO/cli-image-upscaler/actions/workflows/docker.yml)
 [![Docker Hub](https://img.shields.io/docker/v/wolfiowo/cli-image-upscaler?sort=semver&label=docker%20hub)](https://hub.docker.com/r/wolfiowo/cli-image-upscaler)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Views](https://hits.sh/github.com/Wolfi-OwO/cli-image-upscaler.svg?label=views&color=2f6f9f)
 
 ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)
 
