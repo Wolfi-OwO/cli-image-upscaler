@@ -33,7 +33,7 @@ jobs:
           severity: CRITICAL,HIGH,MEDIUM
           ignore-unfixed: true
         env:
-          TRIVY_DB_REPOSITORY: public.ecr.aws/aquasecurity/trivy-db
+          TRIVY_DB_REPOSITORY: mirror.gcr.io/aquasec/trivy-db
 
       - name: Upload SARIF to code scanning
         # `always()` alone runs this even when the scan produced no file, and the
