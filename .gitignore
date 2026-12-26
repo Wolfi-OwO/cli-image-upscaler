@@ -48,3 +48,4 @@ samples/output/
 *.swp
 .DS_Store
 Thumbs.db
+.caos/
