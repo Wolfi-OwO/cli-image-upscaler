@@ -1,6 +1,8 @@
+<p align="center"><img src=".github/brand/cover.png" alt="cli-image-upscaler" width="100%"></p>
+
 <div align="center">
 
-# image-upscaler
+# <img src=".github/brand/icon.svg" width="32" height="32" alt=""> image-upscaler
 
 **Free, AI-powered command-line image upscaling — up to 16× larger and sharper.**
 
