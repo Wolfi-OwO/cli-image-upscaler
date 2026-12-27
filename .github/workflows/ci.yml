@@ -40,7 +40,8 @@ jobs:
       fail-fast: false
       matrix:
         # Pinned: Python 3.9 has no build for ubuntu-latest (26.04), and the package still supports it.
-        os: [ubuntu-24.04, windows-latest, macos-latest]
+        # macOS is left out: GitHub repeatedly never assigned an arm64 runner, which kept main red.
+        os: [ubuntu-24.04, windows-latest]
         python-version: ["3.9", "3.10", "3.11", "3.12"]
     steps:
       - uses: actions/checkout@v7
